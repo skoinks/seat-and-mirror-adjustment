@@ -1,0 +1,394 @@
+French. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Modifiable uniquement dans le menu principal, sous MODS.
+
+[core 2]
+Press a key
+Pressez une touche
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+flèche haut
+
+[core 5]
+D-pad down
+flèche bas
+
+[core 6]
+D-pad left
+flèche gauche
+
+[core 7]
+D-pad right
+flèche droite
+
+[core 8]
+left stick
+stick gauche
+
+[core 9]
+right stick
+stick droit
+
+[core 10]
+Cross
+Croix
+
+[core 11]
+Circle
+Rond
+
+[core 12]
+Square
+Carré
+
+[core 13]
+Triangle
+Triangle
+
+[core 14]
+The same key is also {1}.
+La même touche sert aussi à : {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modifier.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant : choisissez le côté clavier et appuyez sur un bouton du volant. La touche du clavier marche toujours.
+
+[core 17]
+To change the controller button
+Pour changer le bouton de la manette,
+
+[core 18]
+Press a button
+Pressez un bouton
+
+[core 19]
+Keyboard
+Clavier
+
+[core 20]
+Controller
+Manette
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Aucun mod installé. Placez des fichiers .srmod dans le dossier scripts/srmods et redémarrez le jeu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+appuyez sur le nouveau. Pour en combiner deux, maintenez le premier et appuyez sur le second. Attendez pour garder l'ancien. Sur cette ligne, maintenez gauche pour celui d'origine ou droite pour aucun.
+
+[core 23]
+The same controller button is also {1}.
+Le même bouton de manette sert aussi à : {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Il ne sert qu'hors du camion : ce peut donc être un bouton qui fait autre chose quand vous conduisez.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Un bouton seul perd sa fonction du jeu pendant que vous conduisez.
+
+[core 26]
+Can't use {1}
+{1} inutilisable
+
+[core 27]
+{1} had an error and is off until you load again
+{1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 49]
+Wheel button {1}
+Bouton {1} du volant
+
+[core 59]
+Gearbox
+Boîte de vitesses
+
+[core 58]
+Weather
+Météo
+
+[core 66]
+Graphics
+Graphismes
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Cadrans
+
+[core 68]
+Trucks
+Camions
+
+[core 69]
+Map and menus
+Carte et menus
+
+[core 70]
+Other
+Autres
+
+[core 28]
+type
+écrire
+
+[core 29]
+delete
+effacer
+
+[core 30]
+space
+espace
+
+[core 31]
+capital
+majuscule
+
+[core 32]
+done
+terminé
+
+[core 33]
+cancel
+annuler
+
+[core 74]
+Smoke
+Fumée
+
+[core 75]
+Picture
+Image
+
+[core 76]
+Truck effects
+Effets sur les camions
+
+[core 77]
+Windshield
+Pare-brise
+
+[core 78]
+Time
+Heure
+
+[core 79]
+Ground
+Sol
+
+[core 80]
+Testing
+Tests
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Sans effet quand « Compatibilité Next Gen Gameplay » est activé.
+
+[core 36]
+Needs Clutch on.
+« Embrayage » doit être activé.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+« Embrayage » ou « Compatibilité Next Gen Gameplay » doit être activé.
+
+[core 38]
+Needs Stall in high gears on.
+« Calage sur rapports longs » doit être activé.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Quand « Embrayage » est désactivé, les pédales démarrent toujours le moteur.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Quand « Compatibilité Next Gen Gameplay » est activé, les pédales démarrent toujours le moteur.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Sans effet avec la grille de vitesses « Automatique ».
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Avec la grille de vitesses « Automatique » et « Compatibilité Next Gen Gameplay », les pédales démarrent toujours le moteur.
+
+[core 43]
+Needs Money shift damage on.
+« Dégâts de surrégime » doit être activé.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Sans effet quand « Maintenir frein pour reculer » est activé.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
+
+[core 51]
+Needs Mud on the windshield on.
+« Boue sur le pare-brise » doit être activé.
+
+[core 52]
+Needs Washer fluid on.
+« Lave-glace » doit être activé.
+
+[core 55]
+Not used with Automatic wipers on.
+Non utilisé quand Essuie-glaces automatiques est activé.
+
+[core 53]
+Needs Finer rain and snow on.
+« Pluie et neige plus fines » doit être activé.
+
+[core 54]
+Only used with Weather on As the map has it.
+Ne sert que si « Météo » est sur « Celle de la carte ».
+
+[core 71]
+Needs Free mouse in the cab on.
+« Souris libre en cabine » doit être activé.
+
+[core 72]
+Needs Free mouse outside on.
+« Souris libre en vue extérieure » doit être activé.
+
+[core 73]
+Needs Center the cab view on.
+« Recentrer la vue en cabine » doit être activé.
+
+[core 56]
+Only used while your truck is shown as an arrow.
+Ne sert que si votre camion est affiché comme une flèche.
+
+[core 57]
+Needs GPS in the garage on.
+L'option GPS au garage doit être activée.
+
+[seat_position 1]
+Seat and Mirror Adjustment
+Seat and Mirror Adjustment
+
+[seat_position 28]
+Moves the driver's seat of each truck forward or back and up or down, sets its field of view and turns its mirrors. For the view from the cab.
+Déplace le siège conducteur de chaque camion vers l'avant ou l'arrière et vers le haut ou le bas, règle le champ de vision et oriente les rétroviseurs. Pour la vue en cabine.
+
+[seat_position 3]
+Seat and mirrors in the V menu
+Siège et rétroviseurs dans le menu V
+
+[seat_position 4]
+Adds Seat and mirrors to the V menu. The Adjust seat and mirrors key works either way.
+Ajoute « Siège et rétroviseurs » au menu V. La touche « Régler le siège et les rétroviseurs » marche dans tous les cas.
+
+[seat_position 5]
+Reset
+Réinitialiser
+
+[seat_position 6]
+SEAT AND MIRRORS
+SIÈGE ET RÉTROVISEURS
+
+[seat_position 7]
+Seat
+Siège
+
+[seat_position 9]
+FOV
+FOV
+
+[seat_position 10]
+Close
+Fermer
+
+[seat_position 11]
+Next
+Suivant
+
+[seat_position 12]
+The mirrors are off in the game's graphics settings, so they can't be turned.
+Les rétroviseurs sont désactivés dans les réglages graphiques du jeu : impossible de les orienter.
+
+[seat_position 13]
+The seat can't be adjusted: sr_seat.asi is missing or didn't start. See sr_seat.log
+Impossible de régler le siège : sr_seat.asi est absent ou n'a pas démarré. Voir sr_seat.log
+
+[seat_position 14]
+The seat can only be adjusted in the cab view.
+Le siège ne se règle qu'en vue cabine.
+
+[seat_position 15]
+Left mirror
+Rétroviseur gauche
+
+[seat_position 16]
+Left front mirror
+Rétroviseur avant gauche
+
+[seat_position 17]
+Left upper mirror
+Rétroviseur supérieur gauche
+
+[seat_position 18]
+Left lower mirror
+Rétroviseur inférieur gauche
+
+[seat_position 19]
+Inside mirror
+Rétroviseur intérieur
+
+[seat_position 20]
+Inside front mirror
+Rétroviseur intérieur avant
+
+[seat_position 21]
+Inside upper mirror
+Rétroviseur intérieur supérieur
+
+[seat_position 22]
+Inside lower mirror
+Rétroviseur intérieur inférieur
+
+[seat_position 23]
+Right mirror
+Rétroviseur droit
+
+[seat_position 24]
+Right front mirror
+Rétroviseur avant droit
+
+[seat_position 25]
+Right upper mirror
+Rétroviseur supérieur droit
+
+[seat_position 26]
+Right lower mirror
+Rétroviseur inférieur droit
+
+[seat_position 27]
+Adjust seat and mirrors
+Régler le siège et les rétroviseurs

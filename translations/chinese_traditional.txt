@@ -1,0 +1,394 @@
+Traditional Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主選單的「模組」中變更。
+
+[core 2]
+Press a key
+請按一個按鍵
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向鍵上
+
+[core 5]
+D-pad down
+方向鍵下
+
+[core 6]
+D-pad left
+方向鍵左
+
+[core 7]
+D-pad right
+方向鍵右
+
+[core 8]
+left stick
+左搖桿
+
+[core 9]
+right stick
+右搖桿
+
+[core 10]
+Cross
+叉鈕
+
+[core 11]
+Circle
+圓圈鈕
+
+[core 12]
+Square
+方塊鈕
+
+[core 13]
+Triangle
+三角鈕
+
+[core 14]
+The same key is also {1}.
+此按鍵也用於「{1}」。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右選擇鍵盤或控制器，然後按下進行變更。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+鍵盤：按下新按鍵。Esc保留原按鍵，Delete恢復預設，Backspace清除按鍵。
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+方向盤：選擇鍵盤一側，然後按下方向盤上的按鈕。原按鍵仍然有效。
+
+[core 17]
+To change the controller button
+變更控制器按鈕：
+
+[core 18]
+Press a button
+請按一個按鈕
+
+[core 19]
+Keyboard
+鍵盤
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+尚未安裝模組。請將.srmod檔案放入scripts/srmods資料夾，然後重新啟動遊戲。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按鈕。如需組合鍵，按住第一個再按第二個。不按則保留原按鈕。在此列按住左可恢復預設，按住右可清除按鈕。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按鈕也用於「{1}」。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+只在卡車外有效，因此可以使用駕駛時另有用途的按鈕。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+單獨使用一個按鈕時，駕駛中該按鈕原有的遊戲功能會失效。
+
+[core 26]
+Can't use {1}
+無法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」發生錯誤，重新載入前將保持關閉
+
+[core 49]
+Wheel button {1}
+方向盤按鈕{1}
+
+[core 59]
+Gearbox
+變速箱
+
+[core 58]
+Weather
+天氣
+
+[core 66]
+Graphics
+圖形
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+儀表
+
+[core 68]
+Trucks
+卡車
+
+[core 69]
+Map and menus
+地圖和選單
+
+[core 70]
+Other
+其他
+
+[core 28]
+type
+輸入
+
+[core 29]
+delete
+刪除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大寫
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 74]
+Smoke
+煙霧
+
+[core 75]
+Picture
+畫面
+
+[core 76]
+Truck effects
+卡車效果
+
+[core 77]
+Windshield
+擋風玻璃
+
+[core 78]
+Time
+時間
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+測試
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支援開啟時，由Next Gen Gameplay負責此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時不使用。
+
+[core 36]
+Needs Clutch on.
+需要開啟「離合器」。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要開啟「離合器」或「Next Gen Gameplay支援」。
+
+[core 38]
+Needs Stall in high gears on.
+需要開啟「高檔位熄火」。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「離合器」關閉時，踩踏板一律會發動引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+換檔配置為「自排」時不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+換檔配置為「自排」且「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要開啟「錯檔超轉損壞」。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「按住剎車倒車」開啟時不使用。
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+此功能由Gauges Overhaul提供，其「駕駛室儀表修正」選項已開啟。
+
+[core 51]
+Needs Mud on the windshield on.
+需要開啟「擋風玻璃上的泥漿」。
+
+[core 52]
+Needs Washer fluid on.
+需要開啟「雨刷水」。
+
+[core 55]
+Not used with Automatic wipers on.
+開啟自動雨刷時不使用。
+
+[core 53]
+Needs Finer rain and snow on.
+需要開啟「更細的雨雪」。
+
+[core 54]
+Only used with Weather on As the map has it.
+僅在「天氣」設為「依地圖原樣」時使用。
+
+[core 71]
+Needs Free mouse in the cab on.
+需要開啟「駕駛室內自由滑鼠」。
+
+[core 72]
+Needs Free mouse outside on.
+需要開啟「車外自由滑鼠」。
+
+[core 73]
+Needs Center the cab view on.
+需要開啟「駕駛室視角回正」。
+
+[core 56]
+Only used while your truck is shown as an arrow.
+僅在您的卡車顯示為箭頭時使用。
+
+[core 57]
+Needs GPS in the garage on.
+需要開啟「車庫出售GPS」。
+
+[seat_position 1]
+Seat and Mirror Adjustment
+Seat and Mirror Adjustment
+
+[seat_position 28]
+Moves the driver's seat of each truck forward or back and up or down, sets its field of view and turns its mirrors. For the view from the cab.
+可為每輛卡車前後、上下移動駕駛座椅，設定視野，並轉動後視鏡。用於駕駛室內視角。
+
+[seat_position 3]
+Seat and mirrors in the V menu
+V選單中的座椅和後視鏡
+
+[seat_position 4]
+Adds Seat and mirrors to the V menu. The Adjust seat and mirrors key works either way.
+在V選單中新增「座椅和後視鏡」。無論是否開啟，「調整座椅和後視鏡」按鍵都有效。
+
+[seat_position 5]
+Reset
+重設
+
+[seat_position 6]
+SEAT AND MIRRORS
+座椅和後視鏡
+
+[seat_position 7]
+Seat
+座椅
+
+[seat_position 9]
+FOV
+FOV
+
+[seat_position 10]
+Close
+關閉
+
+[seat_position 11]
+Next
+下一個
+
+[seat_position 12]
+The mirrors are off in the game's graphics settings, so they can't be turned.
+遊戲圖形設定中的「鏡面反射」已關閉，因此無法轉動後視鏡。
+
+[seat_position 13]
+The seat can't be adjusted: sr_seat.asi is missing or didn't start. See sr_seat.log
+無法調整座椅：缺少sr_seat.asi或其未能啟動。請查看sr_seat.log
+
+[seat_position 14]
+The seat can only be adjusted in the cab view.
+只能在駕駛室內視角下調整座椅。
+
+[seat_position 15]
+Left mirror
+左後視鏡
+
+[seat_position 16]
+Left front mirror
+左後視鏡（前）
+
+[seat_position 17]
+Left upper mirror
+左後視鏡（上）
+
+[seat_position 18]
+Left lower mirror
+左後視鏡（下）
+
+[seat_position 19]
+Inside mirror
+車內後視鏡
+
+[seat_position 20]
+Inside front mirror
+車內後視鏡（前）
+
+[seat_position 21]
+Inside upper mirror
+車內後視鏡（上）
+
+[seat_position 22]
+Inside lower mirror
+車內後視鏡（下）
+
+[seat_position 23]
+Right mirror
+右後視鏡
+
+[seat_position 24]
+Right front mirror
+右後視鏡（前）
+
+[seat_position 25]
+Right upper mirror
+右後視鏡（上）
+
+[seat_position 26]
+Right lower mirror
+右後視鏡（下）
+
+[seat_position 27]
+Adjust seat and mirrors
+調整座椅和後視鏡

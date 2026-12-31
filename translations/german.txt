@@ -1,0 +1,394 @@
+German. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Kann nur im Hauptmenü unter MODS geändert werden.
+
+[core 2]
+Press a key
+Taste drücken
+
+[core 3]
+or
+oder
+
+[core 4]
+D-pad up
+Steuerkreuz hoch
+
+[core 5]
+D-pad down
+Steuerkreuz runter
+
+[core 6]
+D-pad left
+Steuerkreuz links
+
+[core 7]
+D-pad right
+Steuerkreuz rechts
+
+[core 8]
+left stick
+linker Stick
+
+[core 9]
+right stick
+rechter Stick
+
+[core 10]
+Cross
+Kreuz
+
+[core 11]
+Circle
+Kreis
+
+[core 12]
+Square
+Quadrat
+
+[core 13]
+Triangle
+Dreieck
+
+[core 14]
+The same key is also {1}.
+Dieselbe Taste gilt auch für: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Mit links und rechts wählst du Tastatur oder Controller. Dann drücken, um die Taste zu ändern.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Tastatur: neue Taste drücken. Esc behält die alte. Delete stellt die ursprüngliche wieder her. Backspace lässt sie leer.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Lenkrad: wähle die Tastaturseite und drücke eine Taste am Lenkrad. Die Taste der Tastatur geht weiterhin.
+
+[core 17]
+To change the controller button
+Zum Ändern der Controllertaste
+
+[core 18]
+Press a button
+Taste drücken
+
+[core 19]
+Keyboard
+Tastatur
+
+[core 20]
+Controller
+Controller
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Keine Mods installiert. Lege .srmod-Dateien in den Ordner scripts/srmods und starte das Spiel neu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+die neue drücken. Für zwei zusammen die erste halten und die zweite drücken. Warten behält die alte. In dieser Zeile links halten für die ursprüngliche oder rechts für keine.
+
+[core 23]
+The same controller button is also {1}.
+Dieselbe Controllertaste gilt auch für: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Wirkt nur außerhalb des Trucks. Es kann also eine Taste sein, die beim Fahren etwas anderes tut.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Eine einzelne Taste verliert beim Fahren ihre Funktion aus dem Spiel.
+
+[core 26]
+Can't use {1}
+{1} geht nicht
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: Fehler, bis zum nächsten Laden aus
+
+[core 49]
+Wheel button {1}
+Lenkradtaste {1}
+
+[core 59]
+Gearbox
+Getriebe
+
+[core 58]
+Weather
+Wetter
+
+[core 66]
+Graphics
+Grafik
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+Anzeigen
+
+[core 68]
+Trucks
+Trucks
+
+[core 69]
+Map and menus
+Karte und Menüs
+
+[core 70]
+Other
+Sonstiges
+
+[core 28]
+type
+tippen
+
+[core 29]
+delete
+löschen
+
+[core 30]
+space
+Leerzeichen
+
+[core 31]
+capital
+groß
+
+[core 32]
+done
+fertig
+
+[core 33]
+cancel
+abbrechen
+
+[core 74]
+Smoke
+Rauch
+
+[core 75]
+Picture
+Bild
+
+[core 76]
+Truck effects
+Effekte an Trucks
+
+[core 77]
+Windshield
+Windschutzscheibe
+
+[core 78]
+Time
+Zeit
+
+[core 79]
+Ground
+Boden
+
+[core 80]
+Testing
+Testen
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Das übernimmt Next Gen Gameplay, solange der Support dafür an ist.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Ohne Wirkung, wenn der Support für Next Gen Gameplay an ist.
+
+[core 36]
+Needs Clutch on.
+„Kupplung“ muss an sein.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+„Kupplung“ oder „Support für Next Gen Gameplay“ muss an sein.
+
+[core 38]
+Needs Stall in high gears on.
+„Abwürgen in hohen Gängen“ muss an sein.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Ist „Kupplung“ aus, starten die Pedale immer den Motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Ist „Support für Next Gen Gameplay“ an, starten die Pedale immer den Motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Ohne Wirkung beim Schaltschema „Automatik“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Mit dem Schaltschema „Automatik“ und „Support für Next Gen Gameplay“ starten die Pedale immer den Motor.
+
+[core 43]
+Needs Money shift damage on.
+„Schaden durch Verschalten“ muss an sein.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Ohne Wirkung, wenn „Bremse halten für Rückwärts“ an ist.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Das macht Gauges Overhaul. Dort ist „Instrumente-Fix“ eingeschaltet.
+
+[core 51]
+Needs Mud on the windshield on.
+„Schlamm auf der Scheibe“ muss an sein.
+
+[core 52]
+Needs Washer fluid on.
+„Waschwasser“ muss an sein.
+
+[core 55]
+Not used with Automatic wipers on.
+Wird bei eingeschalteter Option Automatische Wischer nicht benutzt.
+
+[core 53]
+Needs Finer rain and snow on.
+„Feinerer Regen und Schnee“ muss an sein.
+
+[core 54]
+Only used with Weather on As the map has it.
+Nur bei „Wetter“ auf „Wie die Karte es hat“ von Bedeutung.
+
+[core 71]
+Needs Free mouse in the cab on.
+„Freie Maus in der Kabine“ muss an sein.
+
+[core 72]
+Needs Free mouse outside on.
+„Freie Maus außen“ muss an sein.
+
+[core 73]
+Needs Center the cab view on.
+„Kabinenansicht zentrieren“ muss an sein.
+
+[core 56]
+Only used while your truck is shown as an arrow.
+Wird nur verwendet, wenn dein Truck als Pfeil angezeigt wird.
+
+[core 57]
+Needs GPS in the garage on.
+GPS in der Werkstatt muss an sein.
+
+[seat_position 1]
+Seat and Mirror Adjustment
+Seat and Mirror Adjustment
+
+[seat_position 28]
+Moves the driver's seat of each truck forward or back and up or down, sets its field of view and turns its mirrors. For the view from the cab.
+Verstellt bei jedem Truck den Fahrersitz nach vorn oder hinten und nach oben oder unten, legt das Sichtfeld fest und dreht die Spiegel. Für die Ansicht aus der Kabine.
+
+[seat_position 3]
+Seat and mirrors in the V menu
+Sitz und Spiegel im V-Menü
+
+[seat_position 4]
+Adds Seat and mirrors to the V menu. The Adjust seat and mirrors key works either way.
+Fügt dem V-Menü „Sitz und Spiegel“ hinzu. Die Taste „Sitz und Spiegel einstellen“ funktioniert immer.
+
+[seat_position 5]
+Reset
+Zurücksetzen
+
+[seat_position 6]
+SEAT AND MIRRORS
+SITZ UND SPIEGEL
+
+[seat_position 7]
+Seat
+Sitz
+
+[seat_position 9]
+FOV
+FOV
+
+[seat_position 10]
+Close
+Schließen
+
+[seat_position 11]
+Next
+Weiter
+
+[seat_position 12]
+The mirrors are off in the game's graphics settings, so they can't be turned.
+Die Spiegel sind in den Grafikeinstellungen des Spiels aus und lassen sich deshalb nicht drehen.
+
+[seat_position 13]
+The seat can't be adjusted: sr_seat.asi is missing or didn't start. See sr_seat.log
+Der Sitz lässt sich nicht einstellen: sr_seat.asi fehlt oder ist nicht gestartet. Siehe sr_seat.log
+
+[seat_position 14]
+The seat can only be adjusted in the cab view.
+Der Sitz lässt sich nur in der Kabinenansicht einstellen.
+
+[seat_position 15]
+Left mirror
+Linker Spiegel
+
+[seat_position 16]
+Left front mirror
+Linker vorderer Spiegel
+
+[seat_position 17]
+Left upper mirror
+Linker oberer Spiegel
+
+[seat_position 18]
+Left lower mirror
+Linker unterer Spiegel
+
+[seat_position 19]
+Inside mirror
+Innenspiegel
+
+[seat_position 20]
+Inside front mirror
+Vorderer Innenspiegel
+
+[seat_position 21]
+Inside upper mirror
+Oberer Innenspiegel
+
+[seat_position 22]
+Inside lower mirror
+Unterer Innenspiegel
+
+[seat_position 23]
+Right mirror
+Rechter Spiegel
+
+[seat_position 24]
+Right front mirror
+Rechter vorderer Spiegel
+
+[seat_position 25]
+Right upper mirror
+Rechter oberer Spiegel
+
+[seat_position 26]
+Right lower mirror
+Rechter unterer Spiegel
+
+[seat_position 27]
+Adjust seat and mirrors
+Sitz und Spiegel einstellen

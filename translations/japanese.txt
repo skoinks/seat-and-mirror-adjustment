@@ -1,0 +1,394 @@
+Japanese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+メインメニューの「MOD」でのみ変更できます。
+
+[core 2]
+Press a key
+キーを押す
+
+[core 3]
+or
+または
+
+[core 4]
+D-pad up
+十字キー上
+
+[core 5]
+D-pad down
+十字キー下
+
+[core 6]
+D-pad left
+十字キー左
+
+[core 7]
+D-pad right
+十字キー右
+
+[core 8]
+left stick
+左スティック
+
+[core 9]
+right stick
+右スティック
+
+[core 10]
+Cross
+×ボタン
+
+[core 11]
+Circle
+○ボタン
+
+[core 12]
+Square
+□ボタン
+
+[core 13]
+Triangle
+△ボタン
+
+[core 14]
+The same key is also {1}.
+同じキーが「{1}」にも使われています。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+左右でキーボードかコントローラーを選び、押して変更します。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+ハンドル: キーボード側を選び、ハンドルのボタンを押します。キーもそのまま使えます。
+
+[core 17]
+To change the controller button
+コントローラーのボタンの変更:
+
+[core 18]
+Press a button
+ボタンを押す
+
+[core 19]
+Keyboard
+キーボード
+
+[core 20]
+Controller
+コントローラー
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Modがありません。.srmodファイルをscripts/srmodsフォルダーに入れて、ゲームを再起動してください。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+新しいボタンを押します。2つ同時の場合は、1つ目を押したまま2つ目を押します。何も押さずに待つと元のままです。この行で左を長押しすると初期設定に戻り、右を長押しすると割り当てなしになります。
+
+[core 23]
+The same controller button is also {1}.
+同じコントローラーのボタンが「{1}」にも使われています。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+トラックの外でのみ働くので、運転中に別の操作をするボタンも使えます。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+単独のボタンを割り当てると、運転中はそのボタンの本来の操作ができなくなります。
+
+[core 26]
+Can't use {1}
+{1}は使えません
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 49]
+Wheel button {1}
+ハンドルボタン{1}
+
+[core 59]
+Gearbox
+ギアボックス
+
+[core 58]
+Weather
+天気
+
+[core 66]
+Graphics
+グラフィック
+
+[core 67]
+GPS
+GPS
+
+[core 61]
+Gauges
+計器
+
+[core 68]
+Trucks
+トラック
+
+[core 69]
+Map and menus
+マップとメニュー
+
+[core 70]
+Other
+その他
+
+[core 28]
+type
+入力
+
+[core 29]
+delete
+削除
+
+[core 30]
+space
+スペース
+
+[core 31]
+capital
+大文字
+
+[core 32]
+done
+完了
+
+[core 33]
+cancel
+キャンセル
+
+[core 74]
+Smoke
+煙
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+トラックのエフェクト
+
+[core 77]
+Windshield
+フロントガラス
+
+[core 78]
+Time
+時間
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+テスト
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+対応がオンの間は、Next Gen Gameplayがこれを行います。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は使われません。
+
+[core 36]
+Needs Clutch on.
+「クラッチ」をオンにする必要があります。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+「クラッチ」か「Next Gen Gameplay対応」をオンにする必要があります。
+
+[core 38]
+Needs Stall in high gears on.
+「高いギアでのエンスト」をオンにする必要があります。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「クラッチ」がオフの間は、常にペダルでエンジンがかかります。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 41]
+Not used with the Automatic shift pattern.
+シフトパターンが「オートマチック」のときは使われません。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+シフトパターンが「オートマチック」で「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 43]
+Needs Money shift damage on.
+「オーバーレブのダメージ」をオンにする必要があります。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「ブレーキ長押しでバック」がオンの間は使われません。
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+これはGauges Overhaulが行います。そちらの「運転席メーターの修正」がオンです。
+
+[core 51]
+Needs Mud on the windshield on.
+「フロントガラスの泥」をオンにする必要があります。
+
+[core 52]
+Needs Washer fluid on.
+「ウォッシャー液」をオンにする必要があります。
+
+[core 55]
+Not used with Automatic wipers on.
+自動ワイパーがオンのときは使われません。
+
+[core 53]
+Needs Finer rain and snow on.
+「細かい雨と雪」をオンにする必要があります。
+
+[core 54]
+Only used with Weather on As the map has it.
+「天気」が「マップのまま」のときだけ使われます。
+
+[core 71]
+Needs Free mouse in the cab on.
+「車内視点のフリーマウス」をオンにする必要があります。
+
+[core 72]
+Needs Free mouse outside on.
+「車外視点のフリーマウス」をオンにする必要があります。
+
+[core 73]
+Needs Center the cab view on.
+「車内視点を正面に戻す」をオンにする必要があります。
+
+[core 56]
+Only used while your truck is shown as an arrow.
+自分のトラックが矢印で表示されているときだけ使われます。
+
+[core 57]
+Needs GPS in the garage on.
+「ガレージのGPS」をオンにする必要があります。
+
+[seat_position 1]
+Seat and Mirror Adjustment
+Seat and Mirror Adjustment
+
+[seat_position 28]
+Moves the driver's seat of each truck forward or back and up or down, sets its field of view and turns its mirrors. For the view from the cab.
+トラックごとに、運転席のシートを前後と上下に動かし、視野角を設定し、ミラーの向きを変えられます。車内視点用です。
+
+[seat_position 3]
+Seat and mirrors in the V menu
+Vメニューにシートとミラーを表示
+
+[seat_position 4]
+Adds Seat and mirrors to the V menu. The Adjust seat and mirrors key works either way.
+Vメニューに「シートとミラー」を追加します。「シートとミラーを調整」のキーは、オフでも使えます。
+
+[seat_position 5]
+Reset
+リセット
+
+[seat_position 6]
+SEAT AND MIRRORS
+シートとミラー
+
+[seat_position 7]
+Seat
+シート
+
+[seat_position 9]
+FOV
+FOV
+
+[seat_position 10]
+Close
+閉じる
+
+[seat_position 11]
+Next
+次へ
+
+[seat_position 12]
+The mirrors are off in the game's graphics settings, so they can't be turned.
+ゲームのグラフィック設定で「ミラー」がオフになっているため、向きを変えられません。
+
+[seat_position 13]
+The seat can't be adjusted: sr_seat.asi is missing or didn't start. See sr_seat.log
+シートを調整できません。sr_seat.asiがないか、起動していません。sr_seat.logを確認してください
+
+[seat_position 14]
+The seat can only be adjusted in the cab view.
+シートは車内視点でのみ調整できます。
+
+[seat_position 15]
+Left mirror
+左ミラー
+
+[seat_position 16]
+Left front mirror
+左前ミラー
+
+[seat_position 17]
+Left upper mirror
+左上ミラー
+
+[seat_position 18]
+Left lower mirror
+左下ミラー
+
+[seat_position 19]
+Inside mirror
+車内ミラー
+
+[seat_position 20]
+Inside front mirror
+車内前ミラー
+
+[seat_position 21]
+Inside upper mirror
+車内上ミラー
+
+[seat_position 22]
+Inside lower mirror
+車内下ミラー
+
+[seat_position 23]
+Right mirror
+右ミラー
+
+[seat_position 24]
+Right front mirror
+右前ミラー
+
+[seat_position 25]
+Right upper mirror
+右上ミラー
+
+[seat_position 26]
+Right lower mirror
+右下ミラー
+
+[seat_position 27]
+Adjust seat and mirrors
+シートとミラーを調整
