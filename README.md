@@ -2,6 +2,8 @@
 
 ![Seat and Mirror Adjustment](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 Move the driver's seat and turn the mirrors in SnowRunner, for each truck. Your game files are not changed.
 
 ![The mirrors turn with the arrows on the panel](images/mirror.gif)
